@@ -13,3 +13,4 @@ WhatsApp Bot powered by **SHAWIN BOY**.
 ```bash
 npm install
 npm start
+.
